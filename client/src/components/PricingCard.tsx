@@ -18,7 +18,7 @@ export function PricingCard({ name, price, duration, features, featured = false 
         <CardTitle className="text-2xl">{name}</CardTitle>
         <CardDescription>{duration}</CardDescription>
         <div className="mt-4">
-          <span className="text-4xl font-bold">{price}</span>
+          <span className="font-bold text-[27px]">{price}</span>
         </div>
       </CardHeader>
       <CardContent className="flex-1">
