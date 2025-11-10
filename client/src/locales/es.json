@@ -81,7 +81,7 @@
     "subtitle": "Paquetes diseñados para cada etapa de tu producto",
     "discovery": {
       "name": "Discovery Sprint",
-      "price": "desde $2,500",
+      "price": "desde €2.300",
       "duration": "10 días",
       "features": [
         "Research de usuarios y mercado",
@@ -93,7 +93,7 @@
     },
     "mvp": {
       "name": "MVP Sprint",
-      "price": "desde $8,000",
+      "price": "desde €7.400",
       "duration": "4-6 semanas",
       "features": [
         "Diseño y prototipo UX/UI",
@@ -105,7 +105,7 @@
     },
     "scale": {
       "name": "Escalamiento",
-      "price": "desde $4,000/mes",
+      "price": "desde €3.700/mes",
       "duration": "Continuo",
       "features": [
         "Equipo extendido dedicado",
@@ -117,7 +117,7 @@
     },
     "support": {
       "name": "Soporte",
-      "price": "desde $1,200/mes",
+      "price": "desde €1.100/mes",
       "duration": "Mensual",
       "features": [
         "Mantenimiento preventivo",
@@ -150,10 +150,10 @@
       "201+": "201+ empleados"
     },
     "budgets": {
-      "<10k": "Menos de $10,000",
-      "10k-25k": "$10,000 - $25,000",
-      "25k-50k": "$25,000 - $50,000",
-      "50k+": "Más de $50,000"
+      "<10k": "Menos de €9.200",
+      "10k-25k": "€9.200 - €23.000",
+      "25k-50k": "€23.000 - €46.000",
+      "50k+": "Más de €46.000"
     }
   },
   "newsletter": {

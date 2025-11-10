@@ -30,7 +30,7 @@ export default function ServiceDetail() {
         i18n.language === 'es' ? 'Figma con wireframes clave' : 'Figma with key wireframes',
         i18n.language === 'es' ? 'Backlog en Notion/Linear' : 'Backlog in Notion/Linear',
       ],
-      priceFrom: '$2,500',
+      priceFrom: '€2.300',
     },
     design: {
       features: [
@@ -45,7 +45,7 @@ export default function ServiceDetail() {
         i18n.language === 'es' ? 'Librería de componentes React/Vue' : 'React/Vue component library',
         i18n.language === 'es' ? 'Documentación en Storybook' : 'Storybook documentation',
       ],
-      priceFrom: '$5,000',
+      priceFrom: '€4.600',
     },
     web: {
       features: [
@@ -61,7 +61,7 @@ export default function ServiceDetail() {
         i18n.language === 'es' ? 'CI/CD configurado' : 'Configured CI/CD',
         i18n.language === 'es' ? 'Documentación técnica' : 'Technical documentation',
       ],
-      priceFrom: '$8,000',
+      priceFrom: '€7.400',
     },
     mobile: {
       features: [
@@ -76,7 +76,7 @@ export default function ServiceDetail() {
         i18n.language === 'es' ? 'Código fuente' : 'Source code',
         i18n.language === 'es' ? 'Apps publicadas en stores' : 'Apps published in stores',
       ],
-      priceFrom: '$12,000',
+      priceFrom: '€11.000',
     },
     data: {
       features: [
@@ -91,7 +91,7 @@ export default function ServiceDetail() {
         i18n.language === 'es' ? 'Dashboard BI' : 'BI dashboard',
         i18n.language === 'es' ? 'Modelos entrenados' : 'Trained models',
       ],
-      priceFrom: '$10,000',
+      priceFrom: '€9.200',
     },
     cloud: {
       features: [
@@ -106,7 +106,7 @@ export default function ServiceDetail() {
         i18n.language === 'es' ? 'Pipeline CI/CD' : 'CI/CD pipeline',
         i18n.language === 'es' ? 'Dashboards de monitoreo' : 'Monitoring dashboards',
       ],
-      priceFrom: '$6,000',
+      priceFrom: '€5.500',
     },
     qa: {
       features: [
@@ -121,7 +121,7 @@ export default function ServiceDetail() {
         i18n.language === 'es' ? 'Reporte de performance' : 'Performance report',
         i18n.language === 'es' ? 'Plan de mejoras' : 'Improvement plan',
       ],
-      priceFrom: '$3,000',
+      priceFrom: '€2.800',
     },
     support: {
       features: [
@@ -136,7 +136,7 @@ export default function ServiceDetail() {
         i18n.language === 'es' ? 'Parches aplicados' : 'Applied patches',
         i18n.language === 'es' ? 'Reportes de uptime' : 'Uptime reports',
       ],
-      priceFrom: '$1,200/mes',
+      priceFrom: '€1.100/mes',
     },
   };
 
