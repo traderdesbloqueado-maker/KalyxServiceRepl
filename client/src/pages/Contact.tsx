@@ -43,11 +43,11 @@ export default function Contact() {
                       <MapPin className="h-6 w-6" />
                     </div>
                     <div>
-                      <h3 className="font-semibold mb-1">Oficinas</h3>
+                      <h3 className="font-semibold mb-1">Oficina</h3>
                       <p className="text-muted-foreground">
-                        Madrid, España<br />
-                        Ciudad de México, México<br />
-                        Buenos Aires, Argentina
+                        P.º de la Castellana, 194<br />
+                        Chamartín, 28046 Madrid<br />
+                        España
                       </p>
                     </div>
                   </div>
@@ -63,9 +63,7 @@ export default function Contact() {
                     <div>
                       <h3 className="font-semibold mb-1">Teléfono</h3>
                       <p className="text-muted-foreground">
-                        +34 900 123 456 (ES)<br />
-                        +52 55 1234 5678 (MX)<br />
-                        +54 11 1234 5678 (AR)
+                        +1 954 338 9164
                       </p>
                     </div>
                   </div>
